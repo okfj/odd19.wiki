@@ -33,7 +33,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 * [Conformant Licenses(英語：オープン準拠ライセンス)](http://opendefinition.org/licenses/)
 
 ### ガイドライン・解説
-* [オープンデータ・ハンドブック](http://opendatahandbook.org/ja/)
+* [オープンデータ・ハンドブック](http://opendatahandbook.org/guide/ja/)
 * [5 ★ オープンデータ](http://5stardata.info/ja/)
 * [Beyond Transparency（英語）](http://beyondtransparency.org/)
 
