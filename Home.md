@@ -21,7 +21,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 * [世界の開催地登録](https://docs.google.com/forms/d/e/1FAIpQLSe43pgb7-nnF_x9AjKu9ieQ10B-qSRu7ek7YNR1QRHfRC4ong/viewform)
     * [世界の開催地登録情報](https://docs.google.com/spreadsheets/d/1cV43fuzwy2q2ZKDWrHVS6XR4O8B01eLevh4PD6nCENE/edit#gid=706382316)
     * [Looking for the Latitude/Longitude Finder?](https://mynasadata.larc.nasa.gov/basic-page/looking-latitudelongitude-finder)
-    * [開催地マップ](http://opendataday.org/#map/)
+    * [開催地マップ](http://opendataday.org/#map)
 * [イベント主催者連絡用Facebookコミュニティ](https://www.facebook.com/groups/154102518072665/)
 * [オープンデータ・デイのロゴを作ろう](http://logo.odd.okfn.jp/)
 
