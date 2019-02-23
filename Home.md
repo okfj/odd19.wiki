@@ -38,6 +38,6 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 * [Beyond Transparency（英語）](http://beyondtransparency.org/)
 
 ### データポータル
-* [DATA.go.jp](http://www.data.go.jp/)
-* [Open DATA METI](http://datameti.go.jp/)
+* [DATA.go.jp](https://www.data.go.jp/)
+* [G空間情報センター](https://www.geospatial.jp/)
 * [Link Data](http://linkdata.org/)
