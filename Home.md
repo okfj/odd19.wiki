@@ -38,6 +38,25 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 * [Beyond Transparency（英語）](http://beyondtransparency.org/)
 
 ### データポータル
-* [DATA.go.jp](https://www.data.go.jp/)
+* [データカタログサイト（DATA.GO.JP）]( https://www.data.go.jp/)
+* [政府統計の総合窓口(e-Stat)](https://www.e-stat.go.jp/)
+* [自治体のオープンデータ](https://www.itdashboard.go.jp/Statistics/autonomy#100)
 * [G空間情報センター](https://www.geospatial.jp/)
+* [農業データプラットホーム(WAGRI)](https://wagri.net/)
+* [RESAS - 地域経済分析システム](https://resas.go.jp/)
 * [Link Data](http://linkdata.org/)
+* [政府衛星データのオープン&フリー化及びデータ利用環境整備事業](https://www.tellusxdp.com/ja/)
+
+### 関連リンク
+* [政府CIOポータル](https://cio.go.jp/)
+    - [政府CIOポータル オープンデータ](https://cio.go.jp/policy-opendata)
+    - [世界最先端デジタル国家創造宣言・官民データ活用推進基本計画](https://cio.go.jp/data-basis)
+    - [オープンデータ100（政府CIOポータル）](https://cio.go.jp/opendata100)
+* [地方公共団体のオープンデータの推進](http://www.soumu.go.jp/menu_seisaku/ictseisaku/ictriyou/opendata/index.html)    
+    - [オープンデータ研修ポータル](https://www.opendata-training.org/)
+* [高度情報通信ネットワーク社会推進戦略本部（IT総合戦略本部）](https://www.kantei.go.jp/jp/singi/it2/)
+* [一般社団法人オープン＆ビッグデータ活用・地方創生推進機構 (VLED)](http://www.vled.or.jp/)
+* [情報通信白書](http://www.soumu.go.jp/johotsusintokei/whitepaper/)
+* [情報通信統計データベース](http://www.soumu.go.jp/johotsusintokei/)
+* [総務省統計局](http://www.stat.go.jp/)
+
