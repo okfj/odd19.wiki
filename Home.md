@@ -29,10 +29,8 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 
 ## 関連リソース
 ### 定義・ライセンス
-* [オープンの定義](http://opendefinition.org/okd/japanese)
+* [オープンの定義](http://opendefinition.org/od/2.1/ja/)
 * [Conformant Licenses(英語：オープン準拠ライセンス)](http://opendefinition.org/licenses/)
-* [CC’s Next Generation Licenses ? Welcome Version 4.0!（英語）](https://creativecommons.org/weblog/entry/40768)
-* [CC0日本語版のパブリックコメントの開催](http://creativecommons.jp/weblog/2013/11/5065/)
 
 ### ガイドライン・解説
 * [オープンデータ・ハンドブック](http://opendatahandbook.org/ja/)
