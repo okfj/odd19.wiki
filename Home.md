@@ -61,4 +61,4 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 * [総務省統計局](http://www.stat.go.jp/)
 
 ### メモ
-* [インターナショナル・オープンデータ・デイ　参加マニュアル（非公式）(2017/02/23　Code for Ibaraki　柴田重さん作成)](https://docs.google.com/document/d/15wd3fUKRfOveuFN4muIdTEYCwytkbbLZIkqzCK-cDY8/edit)
+* [インターナショナル・オープンデータ・デイ　参加マニュアル（非公式）(2017/02/23　Code for Ibaraki 柴田重臣さん作成)](https://docs.google.com/document/d/15wd3fUKRfOveuFN4muIdTEYCwytkbbLZIkqzCK-cDY8/edit)
