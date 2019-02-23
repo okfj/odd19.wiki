@@ -45,7 +45,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDF4RQXh-oEdKFlv3EkXkQO3O0tye8P8QHZ9SN
 * [農業データプラットホーム(WAGRI)](https://wagri.net/)
 * [RESAS - 地域経済分析システム](https://resas.go.jp/)
 * [Tellus - 政府衛星データのオープン&フリー化及びデータ利用環境整備事業](https://www.tellusxdp.com/ja/)
-* [Link Data](http://linkdata.org/)
+* [LinkData.org - オープンデータ活用支援プラットフォーム](http://linkdata.org/)
 
 ### 関連リンク
 * [政府CIOポータル](https://cio.go.jp/)
